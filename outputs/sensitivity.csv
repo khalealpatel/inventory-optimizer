@@ -1,0 +1,4 @@
+service_level,z,safety_stock_units,stockout_weeks,fill_rate,carrying_cost,ordering_cost,lost_margin,total_cost
+0.9,1.29,24074.9,37,0.9904,29098.52,19450.0,7643.98,56192.5
+0.95,1.65,30793.5,32,0.9912,30880.95,19650.0,6989.76,57520.71
+0.99,2.33,43484.2,22,0.9937,35005.83,20100.0,5362.63,60468.46

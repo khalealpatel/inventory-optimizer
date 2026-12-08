@@ -1,0 +1,9 @@
+measure,before,after
+stockout_weeks,605,32
+fill_rate,0.7982,0.9912
+carrying_cost,15116.5669,30880.9502
+ordering_cost,30800.0,19650.0
+lost_margin,135398.1667,6989.76
+total_cost,181314.7336,57520.7102
+orders,616,393
+avg_on_hand_units,46553.9327,101103.9038

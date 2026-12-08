@@ -5,11 +5,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
 
-
-def main() -> int:
-    print("inventory-optimizer: model not built yet.")
-    return 0
-
+from inventory_optimizer.cli import main  # noqa: E402
 
 if __name__ == "__main__":
     raise SystemExit(main())

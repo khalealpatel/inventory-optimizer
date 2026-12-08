@@ -1,0 +1,10 @@
+[project]
+name = "inventory-optimizer"
+version = "0.1.0"
+description = "EOQ, safety stock and reorder points vs a reorder-when-empty habit, simulated on public retail data."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

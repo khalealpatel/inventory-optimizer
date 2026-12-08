@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+
+# Raw dataset download (re-created by `python data/fetch.py`)
+data/raw/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

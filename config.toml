@@ -1,0 +1,41 @@
+# Cost and policy assumptions for the inventory model.
+#
+# None of these numbers come from the dataset. The UCI file has selling prices
+# and quantities only, so every cost below is a stated planning assumption.
+# Change a value here and rerun `python main.py`; nothing else needs editing.
+
+[costs]
+# S: fixed cost of placing one purchase order (admin, receiving, freight
+# minimum), in dataset currency. Drives EOQ lot size and ordering cost.
+order_cost = 50.0
+
+# Annual holding cost as a share of unit cost (capital, storage, shrink,
+# obsolescence). H = holding_rate x unit_cost per unit per year.
+holding_rate = 0.25
+
+# Unit cost = median selling price x cost_factor, i.e. a 40% gross margin.
+# Also sets lost margin per unfilled unit: unit_cost x (1/cost_factor - 1).
+# The committed CSV was built with 0.6; if you change this, rerun
+# `python data/fetch.py` so unit costs are rebuilt with the new factor.
+cost_factor = 0.6
+
+[policy]
+# L: weeks from placing an order to receiving it, same for every SKU.
+lead_time_weeks = 2
+
+# Target cycle service level: probability of no stockout during a lead time.
+# Converted to z with an inverse normal, rounded up to two decimals (95% -> 1.65).
+service_level = 0.95
+
+# Service levels for the sensitivity run.
+sensitivity_levels = [0.90, 0.95, 0.99]
+
+[simulation]
+# Seed for the demand resampling. Both policies see the same demand path.
+seed = 2011
+weeks = 52
+
+[charts]
+# SKUs drawn in outputs/on_hand_examples.png. Default: the three highest-ranked
+# SKUs by distinct invoices (the first three in the processed CSV).
+example_skus = ["85123A", "85099B", "22423"]

@@ -38,4 +38,4 @@ weeks = 52
 [charts]
 # SKUs drawn in outputs/on_hand_examples.png. Default: the three highest-ranked
 # SKUs by distinct invoices (the first three in the processed CSV).
-example_skus = ["85123A", "85099B", "84879"]
+example_skus = ["85123A", "85099B", "22423"]

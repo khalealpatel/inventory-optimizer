@@ -4,6 +4,8 @@
 
 EOQ, safety stock and reorder points per SKU, simulated against a reorder-when-empty habit on 60 real products from a public retail dataset.
 
+**On my portfolio:** [khalealpatel.com/projects/inventory-optimizer](https://khalealpatel.com/projects/inventory-optimizer)
+
 ![Stockout weeks before and after, across 60 SKUs](outputs/stockouts_before_after.png)
 
 Ordering only when the shelf is empty causes stockouts and ties up cash in the wrong items. This project sets an order quantity, safety stock and reorder point for each SKU from its own demand history, then replays a year of demand under both policies to show what changes: stockout weeks, fill rate, carrying cost and lost margin.
